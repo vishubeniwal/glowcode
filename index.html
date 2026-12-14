@@ -5,6 +5,7 @@
 <title>The Glow Code: The Ultimate Guide to Becoming Your Best Version (₹199)</title>
 <meta name="claude:search" content="Landing page for The Glow Code, an illustrated glow-up e-book covering skincare, haircare, fitness, nutrition, sleep, grooming, mindset and a 30-day plan, priced at ₹199. Light yellow, navy and cream cartoon look with animated icons, a flip-through page preview, five pillars, a 30-day timeline, FAQ and buy buttons.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fcf6e6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,700;1,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -14,14 +15,15 @@
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--n);font:400 18px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--n);font:400 clamp(16px,.35vw + 14.5px,20px)/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:50}
 h1,h2,h3{font-family:var(--head);font-style:italic;font-weight:800;margin:0;letter-spacing:-.01em;line-height:1.1}
 h1{font-size:clamp(38px,5.6vw,68px)}
 h2{font-size:clamp(28px,4vw,46px)}
 h3{font-size:20px}
 p{margin:0}
-.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding-left:max(clamp(18px,4vw,64px),env(safe-area-inset-left,0px));padding-right:max(clamp(18px,4vw,64px),env(safe-area-inset-right,0px))}
+img,svg{max-width:100%}
 section{padding:84px 0}
 .hl{background:var(--y);border-radius:.28em;padding:0 .2em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .sticker{background:var(--w);border:2.5px solid var(--n);border-radius:18px;box-shadow:6px 6px 0 var(--n)}
@@ -36,7 +38,7 @@ header nav{display:flex;justify-content:space-between;align-items:center;padding
 .logo b{background:var(--y);border-radius:6px;padding:0 6px;font-weight:800}
 header nav .btn{padding:11px 18px;font-size:15px;box-shadow:3px 3px 0 var(--n)}
 /* hero */
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding-top:20px;padding-bottom:70px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,72px);align-items:center;padding-top:20px;padding-bottom:70px}
 .tag{display:inline-block;background:var(--w);border:2px solid var(--n);border-radius:99px;padding:5px 14px;font-weight:700;font-size:14px;margin-bottom:20px}
 .sub{font-size:20px;color:var(--mut);margin:20px 0 24px;max-width:31em}
 .cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
@@ -44,7 +46,7 @@ header nav .btn{padding:11px 18px;font-size:15px;box-shadow:3px 3px 0 var(--n)}
 .price small{display:block;font:500 14px/1.3 var(--body);font-style:normal;color:var(--mut);margin-top:4px}
 .trust{margin-top:20px;font-size:15px;color:var(--mut);display:flex;gap:16px;flex-wrap:wrap}
 .trust span::before{content:"✓ ";color:var(--g);font-weight:700}
-.stage{position:relative;width:100%;max-width:480px;aspect-ratio:1/1.05;margin:0 auto}
+.stage{position:relative;width:100%;max-width:clamp(320px,42vw,620px);aspect-ratio:1/1.05;margin:0 auto}
 .sun{position:absolute;left:12%;top:14%;width:76%;aspect-ratio:1;border-radius:50%;background:var(--y);animation:breathe 5s ease-in-out infinite}
 @keyframes breathe{50%{transform:scale(1.06)}}
 .cover{position:absolute;left:21%;top:4%;width:58%;border:3px solid var(--n);border-radius:14px;box-shadow:9px 9px 0 var(--n);transform:rotate(-3deg);animation:float 5s ease-in-out infinite}
@@ -79,7 +81,7 @@ header nav .btn{padding:11px 18px;font-size:15px;box-shadow:3px 3px 0 var(--n)}
 /* viewer */
 .peek{background:var(--soft)}
 .vw{display:grid;grid-template-columns:minmax(260px,.9fr) 1.1fr;gap:44px;align-items:center;margin-top:44px;outline:0}
-.frame{position:relative;max-width:400px;width:100%;margin:0 auto}
+.frame{position:relative;max-width:clamp(280px,34vw,480px);width:100%;margin:0 auto}
 .frame img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border:3px solid var(--n);border-radius:16px;box-shadow:9px 9px 0 var(--n);background:var(--w);animation:flip .45s both}
 @keyframes flip{from{opacity:.2;transform:translateX(14px) rotate(1.5deg)}}
 .nav-b{position:absolute;top:50%;width:48px;height:48px;border-radius:50%;background:var(--y);border:2.5px solid var(--n);box-shadow:3px 3px 0 var(--n);font:800 22px/1 var(--body);color:var(--n);cursor:pointer}
@@ -155,7 +157,7 @@ footer p{max-width:48em;margin:0 auto 8px}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (max-width:900px){
 .hero,.vw,.deal{grid-template-columns:1fr}
-.stage{max-width:380px;order:-1}
+.stage{max-width:min(440px,100%);margin-top:8px}
 .badge{width:58px;height:58px}.badge .ico{width:34px;height:34px}
 .tiles{grid-template-columns:repeat(2,1fr)}
 .tl{grid-template-columns:1fr;gap:16px}.track{display:none}
@@ -167,6 +169,10 @@ section{padding:60px 0}.bar{display:flex}
 .stats b{font-size:34px}
 }
 @media (max-width:520px){.tiles{grid-template-columns:1fr}.ths{grid-template-columns:repeat(5,1fr);gap:6px}.cols{gap:6px;padding-left:6px;padding-right:6px}}
+@media (max-width:900px){.frame{max-width:min(440px,100%)}.pan{min-height:0}}
+@media (max-width:640px){.tiles{grid-template-columns:1fr}.hero{padding-bottom:48px}h1{font-size:clamp(34px,10vw,44px)}.cta{gap:16px}.cta .btn{flex:1 1 100%}.price{font-size:40px}.offer{padding:26px 20px}.offer .price{font-size:56px}.offer .tagc{right:10px}.final p{font-size:18px}.vw{gap:28px}.sub{font-size:18px}}
+@media (max-width:440px){.cols{justify-content:flex-start;overflow-x:auto;scrollbar-width:none}.col{flex:0 0 84px}.tag{font-size:13px}.badge{width:50px;height:50px}.badge .ico{width:30px;height:30px}.trust{gap:8px 14px}.stats b{font-size:28px}}
+@media (min-width:1500px){.temple{max-width:1000px}.col{max-width:180px;font-size:17px}.temple.on .col{height:200px}.col .ico{width:56px;height:56px}.tiles{gap:30px}.pan{max-width:760px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.col{height:150px!important}.track i{width:100%!important}}
 </style>
 </head>
